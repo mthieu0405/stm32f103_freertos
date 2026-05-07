@@ -1,0 +1,18 @@
+# ninja log v7
+17	203	7998417376522843	CMakeFiles/stm32f103_freertos.elf.dir/Core/Startup/startup_stm32f103c8tx.s.obj	7ba77c0ddb7e4c7
+38	212	7998417376733178	CMakeFiles/stm32f103_freertos.elf.dir/Board/Src/board.c.obj	ba4aa5996fc410d2
+24	245	7998417376587256	CMakeFiles/stm32f103_freertos.elf.dir/Core/Src/main.c.obj	90f7066ed0b368cb
+32	255	7998417376664880	CMakeFiles/stm32f103_freertos.elf.dir/Core/Src/stm32f1xx_it.c.obj	d63f447a1c78d0a
+28	256	7998417376629746	CMakeFiles/stm32f103_freertos.elf.dir/Core/Src/system_stm32f1xx.c.obj	4d4f2592a6061cb4
+43	337	7998417376774877	CMakeFiles/stm32f103_freertos.elf.dir/App/Src/app_tasks.c.obj	197fb3ceaf27ab88
+48	377	7998417376829593	CMakeFiles/stm32f103_freertos.elf.dir/third_party/FreeRTOS-Kernel/list.c.obj	b680140e0776da75
+213	414	7998417378471898	CMakeFiles/stm32f103_freertos.elf.dir/third_party/FreeRTOS-Kernel/portable/GCC/ARM_CM3/port.c.obj	206257db15d86cbe
+204	416	7998417378388694	CMakeFiles/stm32f103_freertos.elf.dir/third_party/FreeRTOS-Kernel/event_groups.c.obj	8e4293f4c7521abe
+67	430	7998417377036934	CMakeFiles/stm32f103_freertos.elf.dir/third_party/FreeRTOS-Kernel/timers.c.obj	3810a6886a14375f
+245	448	7998417378793801	CMakeFiles/stm32f103_freertos.elf.dir/third_party/FreeRTOS-Kernel/portable/MemMang/heap_4.c.obj	6c843dfd423c6f67
+57	473	7998417376917662	CMakeFiles/stm32f103_freertos.elf.dir/third_party/FreeRTOS-Kernel/queue.c.obj	33c1dfa28f998860
+62	535	7998417376965302	CMakeFiles/stm32f103_freertos.elf.dir/third_party/FreeRTOS-Kernel/tasks.c.obj	e68d8fc63828c92d
+100	820	7998479745562027	build.ninja	af0950c349e96f05
+100	820	7998479745472071	C:/Users/Admin/.cursor/projects/1778130711442/stm32f103_freertos/build/cmake_install.cmake	af0950c349e96f05
+22	2570	7998459916029848	CMakeFiles/stm32f103_freertos.elf.dir/Core/Src/syscalls.c.obj	b2b13f443dac5f9b
+4	327	7998460644029034	stm32f103_freertos.elf	ade94aed72af4bcb

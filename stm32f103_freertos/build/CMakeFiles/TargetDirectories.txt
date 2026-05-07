@@ -1,0 +1,3 @@
+C:/Users/Admin/.cursor/projects/1778130711442/stm32f103_freertos/build/CMakeFiles/stm32f103_freertos.elf.dir
+C:/Users/Admin/.cursor/projects/1778130711442/stm32f103_freertos/build/CMakeFiles/edit_cache.dir
+C:/Users/Admin/.cursor/projects/1778130711442/stm32f103_freertos/build/CMakeFiles/rebuild_cache.dir
